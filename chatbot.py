@@ -1,4 +1,4 @@
-from dotenv import load_dotenv
+ffrom dotenv import load_dotenv
 import streamlit as st
 from langchain_groq import ChatGroq
 
@@ -12,7 +12,7 @@ st.set_page_config(
     page_icon="🤖",
     layout="centered",
 )
-st.title("💬 Generative AI Chatbot")
+st.title("💬 Sheriff's Generative AI Chatbot")
 
 # initiate chat history
 if "chat_history" not in st.session_state:
